@@ -14,28 +14,20 @@
     "tag": "Qui som",
     "title": "Som una empresa de professionals",
     "title_highlight": "amb més de 20 anys d'experiència",
-    "text": "Fundada a Badalona per professionals de la rehabilitació amb més de 20 anys d'experiència en el sector. Hem crescut construint relacions de confiança.",
-    "quote": "El nostre objectiu és la teva satisfacció",
+    "text": "Fundada a Badalona per professionals de la rehabilitació amb més de 20 anys d'experiència en el sector garantint la saisfacció dels nostres clients.",
+    "quote": "El teu projecte, en bones mans",
     "photo": {
       "label": "Treballadors a l'obra",
       "image": "/assets/uploads/trabajador.webp"
     },
     "stats": [
       {
-        "value": "+500",
-        "label": "Projectes completats"
-      },
-      {
-        "value": "98%",
+        "value": "100%",
         "label": "Clients satisfets"
       },
       {
         "value": "20",
         "label": "Anys d'experiència"
-      },
-      {
-        "value": "0",
-        "label": "Subcontractes"
       }
     ]
   },
