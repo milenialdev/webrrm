@@ -1,16 +1,16 @@
 {
   "tag": "Els nostres serveis",
   "title": "Tot el que necessites per a",
-  "title_highlight": "la teva llar",
-  "subtitle": "Oferim solucions integrals per a la rehabilitació del teu habitatge. Qualitat garantida i preus justos.",
+  "title_highlight": "la teva reforma",
+  "subtitle": "Oferim solucions integrals de qualitat per a la rehabilitació del teu immoble a preus justos.",
   "featured": {
-    "title": "Rehabilitació de Façanes",
+    "title": "Rehabilitació de façanes",
     "icon": "building",
     "items": [
       "Rehabilitació i restauració.",
       "Rehabilitació energètica i aïllament tèrmic."
     ],
-    "link": "Saber-ne més",
+    "link": "Contacta'ns",
     "image": "/assets/uploads/rehabilitació-de-façanes.webp"
   },
   "items": [
@@ -21,19 +21,19 @@
       "style": "light"
     },
     {
-      "title": "Aïllament Tèrmic",
+      "title": "Aïllament tèrmic",
       "icon": "sun",
       "text": "Redueix el consum de la teva llar.",
       "style": "terracotta"
     },
     {
-      "title": "Comunitats de Veïns",
+      "title": "Comunitats de veïns",
       "icon": "people",
-      "text": "Especialistes en edificis plurifamiliars. Coordinació total.",
+      "text": "Especialistes en edificis plurifamiliars.",
       "style": "light"
     },
     {
-      "title": "Gestió de Permisos",
+      "title": "Gestió de permisos",
       "icon": "document",
       "text": "Ens encarreguem de tots els tràmits i llicències.",
       "style": "dark-teal"
