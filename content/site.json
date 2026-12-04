@@ -1,12 +1,12 @@
 {
   "hero": {
     "title_highlight1": "projecte",
-    "cta_secondary": "Veure projectes",
+    "cta_secondary": "Coneix la nostra feina",
     "title_highlight2": "solució",
-    "cta_primary": "Parlem del teu projecte",
+    "cta_primary": "Contacta amb nosaltres",
     "title_line1": "Tens un",
     "title_line2": "en ment? Nosaltres",
-    "subtitle": "El nostre equip està a la teva disposició per assessorar-te, acompanyar-te i ajudar-te a dur a terme el projecte que vols fer.",
+    "subtitle": "El nostre equip està a la teva disposició per assessorar-te, acompanyar-te i ajudar-te a dur a terme els teus projectes.",
     "title_line3": "tenim la",
     "image": "/assets/uploads/06.webp"
   },
@@ -15,7 +15,7 @@
     "title": "Som una empresa de professionals",
     "title_highlight": "amb més de 20 anys d'experiència",
     "text": "Fundada a Badalona per professionals de la rehabilitació amb més de 20 anys d'experiència en el sector. Hem crescut construint relacions de confiança.",
-    "quote": "Construïm confiança, obra a obra.",
+    "quote": "El nostre objectiu és la teva satisfacció",
     "photo": {
       "label": "Treballadors a l'obra",
       "image": "/assets/uploads/trabajador.webp"
