@@ -5,6 +5,8 @@ compatibility_date = "2026-09-28"
 [assets]
 directory = "."
 binding = "ASSETS"
+# El Worker rep totes les peticions (tambe les d'arxius) per poder redirigir al domini principal.
+run_worker_first = true
 
 [vars]
 OAUTH_CLIENT_ID = "Ov23liBwpk435avBsfpL"

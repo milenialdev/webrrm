@@ -2,11 +2,11 @@ backend:
   name: github
   repo: milenialdev/webrrm
   branch: main
-  base_url: https://webrrm.carlosbenitoandev.workers.dev
+  base_url: https://rehabilitacionsruizmarin.es
   auth_endpoint: api/auth
 
 locale: "ca"
-site_url: https://webrrm.carlosbenitoandev.workers.dev
+site_url: https://rehabilitacionsruizmarin.es
 logo:
   src: /assets/logo-horizontal.svg
   show_in_header: true

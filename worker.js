@@ -1,6 +1,22 @@
+const MAIN_HOST = "rehabilitacionsruizmarin.es";
+
+// Direccions antigues o alternatives que s'envien al domini principal.
+const REDIRECT_HOSTS = [
+  "www." + MAIN_HOST,
+  "webrrm.carlosbenitoandev.workers.dev",
+];
+
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
+
+    const isOldHost = REDIRECT_HOSTS.includes(url.hostname);
+    const isInsecure = url.hostname === MAIN_HOST && url.protocol === "http:";
+    if (isOldHost || isInsecure) {
+      url.protocol = "https:";
+      url.hostname = MAIN_HOST;
+      return Response.redirect(url.toString(), 301);
+    }
 
     if (url.pathname === "/api/auth") {
       return handleAuth(request, env);

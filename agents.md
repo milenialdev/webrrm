@@ -7,7 +7,7 @@ Guía para cualquier agente (Claude Code) que trabaje en este repo. Describe có
 Landing en catalán para una empresa familiar de rehabilitación de Badalona. Muestra servicios, proyectos hechos (con fotos y etiquetas) y un formulario de contacto. El equipo de la empresa **no es técnico**: todo el contenido se edita desde un panel (`/admin`) sin tocar código.
 
 - Repo: `github.com/milenialdev/webrrm` (rama `main`).
-- Producción: `https://webrrm.carlosbenitoandev.workers.dev` (dominio propio pendiente).
+- Producción: `https://rehabilitacionsruizmarin.es`. `www.` y `webrrm.carlosbenitoandev.workers.dev` redirigen (301) a esa dirección.
 - Idioma de la interfaz web y del panel: **catalán**. Con el usuario (el desarrollador), español.
 
 ## Stack
@@ -81,13 +81,15 @@ Para probar el panel sin login (no toques producción):
 ## Infraestructura y cuentas (no hay secretos aquí)
 
 - **GitHub OAuth App** del panel: su Client ID es público y está en `wrangler.toml` (`[vars]`). El Client Secret está como secret del Worker (se subió con `wrangler secret put OAUTH_CLIENT_SECRET`). Las variables de la sección "Builds" del dashboard de Cloudflare **no llegan al Worker en ejecución**; por eso el Client ID va en `wrangler.toml`.
-- Callback de la OAuth App: `https://webrrm.carlosbenitoandev.workers.dev/api/callback`. `admin/config.yml` tiene la misma URL en `base_url`.
-- **Si se compra un dominio propio**, actualizar: `base_url` en `admin/config.yml`, la Homepage/Callback URL de la OAuth App, los dominios permitidos en Web3Forms y `site_url`. No crear cuentas externas en nombre del usuario: se lo pides y te pasa lo necesario.
+- Redirect URI de la OAuth App: `https://rehabilitacionsruizmarin.es/api/callback` (la antigua de `workers.dev` sigue registrada). `admin/config.yml` usa el mismo dominio en `base_url` y `site_url`.
+- **Dominio**: registrado en SWHosting (titular la empresa; en `.es` los contactos administrativo y técnico deben ser una persona física). DNS en Cloudflare; el Worker tiene como Custom Domains el dominio y `www`.
+- Las redirecciones las hace `worker.js`; por eso `wrangler.toml` tiene `run_worker_first = true`.
+- **Si cambia el dominio**, actualizar: `MAIN_HOST` en `worker.js`, `base_url` y `site_url` en `admin/config.yml`, la Homepage/Redirect URI de la OAuth App y los dominios permitidos en Web3Forms. No crear cuentas externas en nombre del usuario: se lo pides y te pasa lo necesario.
 
 ## Pendiente / ideas
 
 1. **Login del panel con email y contraseña (sin GitHub).** La empresa no tiene GitHub y el doble factor les supera. Recomendado: Netlify Identity + Git Gateway (gratis, solo como servicio de login; la web sigue en Cloudflare; registro "solo por invitación"; backend `git-gateway`). Alternativa: sistema propio en Cloudflare (D1 + Workers + proxy backend de Decap + envío de emails); es bastante más trabajo y el envío de invitaciones exige dominio propio verificado. El usuario aún no ha elegido; mientras tanto el login es con GitHub.
-2. Dominio propio cuando estén contentos con la web.
+2. Opcional: correo con el dominio (p. ej. Cloudflare Email Routing, solo reenvío). Ahora no hay registros MX.
 3. Reescribir las descripciones de 3 proyectos que son una sola palabra (antes eran "categoría").
 4. `README.md` (para el equipo, en catalán) está desfasado: menciona secciones y botones antiguos del panel. Actualizarlo.
 5. Accesibilidad pendiente: no se ha probado con lector de pantalla ni al 200 % de zoom; encabezados H4 del pie tras un H2 y secciones sin nombre propio.
