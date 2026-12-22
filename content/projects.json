@@ -5,6 +5,22 @@
   "subtitle": "Alguns dels nostres treballs més recents a la provincia de Barcelona.",
   "items": [
     {
+      "title": "Reparació de cornisa de formigó - Galileu",
+      "location": "Terrassa",
+      "description": "Treballs en alçada per a la reparació de cornisa de formigó",
+      "date": "2026-12-22",
+      "tags": [
+        "Façanes",
+        "Treballs en alçada",
+        "Forjats",
+        "Pintura"
+      ],
+      "images": [
+        "/assets/uploads/img-20261203-wa0005.webp",
+        "/assets/uploads/img-20261203-wa0004.webp"
+      ]
+    },
+    {
       "title": "Rehabilitació de façana - Jocs Florals",
       "location": "Badalona",
       "description": "Rehabilitació integral de façana: treballs de pintura, sanejat de baranes i substitució de trencaigües.",
