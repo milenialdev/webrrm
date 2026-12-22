@@ -5,19 +5,27 @@
   "subtitle": "Alguns dels nostres treballs més recents a la provincia de Barcelona.",
   "items": [
     {
-      "title": "Reparació de cornisa de formigó - Galileu",
-      "location": "Terrassa",
-      "description": "Treballs en alçada per a la reparació de cornisa de formigó",
+      "title": "Rehabilitació de façana i terrasses - Dos de maig",
+      "location": "Badalona",
+      "description": "Rehabilitació integral de façana, incloent-hi sanejament de façana,  impermeabilització de terrasses i susbstitució de baranes.",
       "date": "2026-12-22",
       "tags": [
         "Façanes",
-        "Treballs en alçada",
-        "Forjats",
-        "Pintura"
+        "Impermeabilització",
+        "Baranes",
+        "Revestiments",
+        "Paviments",
+        "Aïllament",
+        "Terrasses",
+        "Balcons",
+        "Bastides",
+        "Pintura",
+        "Forjats"
       ],
       "images": [
-        "/assets/uploads/img-20261203-wa0005.webp",
-        "/assets/uploads/img-20261203-wa0004.webp"
+        "/assets/uploads/img_20261201_132113.webp",
+        "/assets/uploads/img_20250929_115630.webp",
+        "/assets/uploads/img_20260609_074942.webp"
       ]
     },
     {
@@ -36,6 +44,42 @@
         "/assets/uploads/a1.webp",
         "/assets/uploads/c2.webp",
         "/assets/uploads/c1.webp"
+      ]
+    },
+    {
+      "title": "Rehabilitació de façana - Baldomer Solà",
+      "location": "Badalona",
+      "description": "Rehabilitació integral de façana.",
+      "date": "2026-12-22",
+      "tags": [
+        "Façanes",
+        "Revestiments",
+        "Balcons",
+        "Bastides",
+        "Pintura",
+        "Forjats"
+      ],
+      "images": [
+        "/assets/uploads/img_20261118_112454.webp",
+        "/assets/uploads/img_20261001_121224.webp",
+        "/assets/uploads/img-20261013-wa0022.webp",
+        "/assets/uploads/img-20261013-wa0023.webp"
+      ]
+    },
+    {
+      "title": "Reparació de cornisa de formigó - Galileu",
+      "location": "Terrassa",
+      "description": "Treballs en alçada per a la reparació de cornisa de formigó",
+      "date": "2026-12-22",
+      "tags": [
+        "Façanes",
+        "Treballs en alçada",
+        "Forjats",
+        "Pintura"
+      ],
+      "images": [
+        "/assets/uploads/img-20261203-wa0005.webp",
+        "/assets/uploads/img-20261203-wa0004.webp"
       ]
     },
     {
